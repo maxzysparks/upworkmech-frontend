@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://upworkmech-frontend-81ke6q8rh-maxwell-onyekas-projects.vercel.app/sitemap.xml

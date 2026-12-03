@@ -1,0 +1,295 @@
+/* Analytics Chart Styles */
+
+.analytics-chart {
+  position: relative;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e5e7eb;
+  width: 100%; /* Ensure charts take full width */
+}
+
+.analytics-chart.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9fafb;
+  border: 2px dashed #d1d5db;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6b7280;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.empty-text {
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+.chart-header {
+  padding: 1rem 1.5rem 0.5rem;
+  border-bottom: 1px solid #f3f4f6;
+  background: #fafafa;
+}
+
+.chart-title {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.chart-container {
+  position: relative;
+  padding: 1rem;
+}
+
+/* SVG Chart Styles */
+.line-chart,
+.bar-chart,
+.pie-chart {
+  width: 100%;
+  height: 100%;
+}
+
+.line-path {
+  transition: stroke-width 0.2s ease;
+}
+
+.line-path:hover {
+  stroke-width: 3;
+}
+
+.area-fill {
+  transition: opacity 0.2s ease;
+}
+
+.data-point {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.data-point:hover {
+  r: 6;
+  filter: drop-shadow(0 0 4px rgba(59, 130, 246, 0.5));
+}
+
+.bar {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.bar:hover {
+  opacity: 0.8;
+  filter: brightness(1.1);
+}
+
+.pie-slice {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.pie-slice:hover {
+  filter: brightness(1.1);
+  transform-origin: center;
+  transform: scale(1.02);
+}
+
+.axis-label {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  fill: #6b7280;
+}
+
+.grid line {
+  opacity: 0.3;
+}
+
+/* Tooltip Styles */
+.chart-tooltip {
+  position: fixed;
+  z-index: 1000;
+  pointer-events: none;
+  opacity: 0;
+  animation: fadeIn 0.2s ease forwards;
+  transform: translate(-50%, -100%);
+}
+
+.tooltip-content {
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  min-width: 120px;
+  text-align: center;
+}
+
+.tooltip-date {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-bottom: 0.25rem;
+}
+
+.tooltip-value {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.tooltip-label {
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
+
+/* Legend Styles */
+.chart-legend {
+  padding: 1rem 1.5rem;
+  background: #f8fafc;
+  border-top: 1px solid #e5e7eb;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  gap: 0.75rem;
+}
+
+.legend-item:last-child {
+  margin-bottom: 0;
+}
+
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend-color[data-color="#3b82f6"] { background-color: #3b82f6; }
+.legend-color[data-color="#ef4444"] { background-color: #ef4444; }
+.legend-color[data-color="#10b981"] { background-color: #10b981; }
+.legend-color[data-color="#f59e0b"] { background-color: #f59e0b; }
+.legend-color[data-color="#8b5cf6"] { background-color: #8b5cf6; }
+.legend-color[data-color="#ec4899"] { background-color: #ec4899; }
+.legend-color[data-color="#14b8a6"] { background-color: #14b8a6; }
+.legend-color[data-color="#f97316"] { background-color: #f97316; }
+.legend-color[data-color="#84cc16"] { background-color: #84cc16; }
+.legend-color[data-color="#6366f1"] { background-color: #6366f1; }
+
+.legend-label {
+  flex: 1;
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+.legend-value {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* Unsupported Chart */
+.unsupported-chart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: #fef2f2;
+  border: 2px dashed #fca5a5;
+  border-radius: 8px;
+}
+
+.unsupported-text {
+  color: #dc2626;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -100%) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -100%) scale(1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .chart-header {
+    padding: 0.75rem 1rem 0.5rem;
+  }
+  
+  .chart-title {
+    font-size: 1rem;
+  }
+  
+  .chart-container {
+    padding: 0.75rem;
+  }
+  
+  .axis-label {
+    font-size: 10px;
+  }
+  
+  .tooltip-content {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+  }
+  
+  .tooltip-value {
+    font-size: 1rem;
+  }
+  
+  .chart-legend {
+    padding: 0.75rem 1rem;
+  }
+  
+  .legend-item {
+    margin-bottom: 0.375rem;
+  }
+  
+  .legend-label,
+  .legend-value {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .chart-header {
+    padding: 0.5rem 0.75rem 0.25rem;
+  }
+  
+  .chart-title {
+    font-size: 0.875rem;
+  }
+  
+  .chart-container {
+    padding: 0.5rem;
+  }
+  
+  .empty-icon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .empty-text {
+    font-size: 1rem;
+  }
+}

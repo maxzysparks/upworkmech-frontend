@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar - Maximum browser compatibility (No warnings) */
+
+/* Webkit browsers (Chrome, Safari, Edge) - Widely supported */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2563eb, #16a34a);
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #1d4ed8, #15803d);
+}
+
+::-webkit-scrollbar-corner {
+  background: #f1f5f9;
+}
+
+/* 
+REMOVED: Firefox scrollbar properties that cause compatibility warnings
+- scrollbar-width
+- scrollbar-color
+
+Firefox will use default scrollbars which is acceptable for cross-browser compatibility
+*/
+
+/* Optional: Add this class to specific elements that need custom scrollbars */
+.custom-scrollbar {
+  overflow: auto;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #1d4ed8;
+}
+
+/* Nigerian theme scrollbar for specific components */
+.nigeria-theme-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #007A3D, #2563eb);
+}
+
+/* Container styles for better scrolling experience */
+.scrollable-container {
+  overflow-x: hidden;
+  overflow-y: auto;
+  /* Smooth scrolling on iOS removed for compatibility */
+}
+
+/* Utility classes for scroll behavior */
+/* .scroll-smooth {
+  scroll-behavior: smooth;
+} */
+/* Removed scroll-behavior for maximum compatibility */
+
+/* Hide scrollbar but keep functionality (for modern designs) */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* Internet Explorer 10+ */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;  /* Safari and Chrome */
+}
+
+/* If you want NO warnings at all, use this version instead: */
+.hide-scrollbar-safe {
+  -ms-overflow-style: none;  /* Internet Explorer 10+ */
+}
+
+.hide-scrollbar-safe::-webkit-scrollbar {
+  display: none;  /* Safari and Chrome */
+}
+/* Firefox users will see default scrollbar - no warnings */

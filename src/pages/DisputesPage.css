@@ -1,0 +1,39 @@
+.disputes-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 2rem;
+}
+
+.disputes-page-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.disputes-page-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.disputes-page-header p {
+  font-size: 1.125rem;
+  color: #64748b;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .disputes-page {
+    padding: 1rem;
+  }
+  
+  .disputes-page-header h1 {
+    font-size: 2rem;
+  }
+  
+  .disputes-page-header p {
+    font-size: 1rem;
+  }
+}

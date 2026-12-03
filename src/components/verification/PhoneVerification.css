@@ -1,0 +1,466 @@
+/* Phone Verification Component Styles */
+
+.phone-verification {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.phone-verification-header h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.phone-verification-header p {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.current-phone-status {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+
+.current-phone-status.text-green-600 {
+  border-color: #bbf7d0;
+  background-color: #f0fdf4;
+}
+
+.current-phone-status.text-yellow-600 {
+  border-color: #fde68a;
+  background-color: #fffbeb;
+}
+
+.current-phone-status.text-red-600 {
+  border-color: #fecaca;
+  background-color: #fef2f2;
+}
+
+.status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.status-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.phone-display {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.phone-number {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.edit-phone-btn,
+.verify-phone-btn {
+  padding: 0.5rem 1rem;
+  background-color: #7c3aed;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.edit-phone-btn:hover,
+.verify-phone-btn:hover {
+  background-color: #6d28d9;
+}
+
+.verification-metadata,
+.last-attempt {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.phone-input-section,
+.verification-code-section {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+
+.phone-form,
+.verification-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.phone-input-group {
+  display: flex;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.phone-input-group:focus-within {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+.country-code {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background-color: #f9fafb;
+  border-right: 1px solid #d1d5db;
+  white-space: nowrap;
+}
+
+.flag {
+  font-size: 1.25rem;
+}
+
+.code {
+  font-weight: 600;
+  color: #111827;
+}
+
+.phone-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background-color: white;
+}
+
+.phone-form-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.send-code-btn {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background-color: #059669;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.send-code-btn:hover:not(:disabled) {
+  background-color: #047857;
+}
+
+.send-code-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cancel-edit-btn {
+  padding: 0.75rem 1.5rem;
+  background-color: #f3f4f6;
+  color: #374151;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.cancel-edit-btn:hover {
+  background-color: #e5e7eb;
+}
+
+.verification-instructions {
+  color: #6b7280;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.code-input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.verification-input {
+  width: 200px;
+  padding: 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  border: 2px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  letter-spacing: 0.25rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.verification-input:focus {
+  outline: none;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+.code-input-hint {
+  font-size: 0.75rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+.verification-form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.verify-code-btn {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background-color: #7c3aed;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.verify-code-btn:hover:not(:disabled) {
+  background-color: #6d28d9;
+}
+
+.verify-code-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.resend-code-btn {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background-color: #f3f4f6;
+  color: #374151;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.resend-code-btn:hover:not(:disabled) {
+  background-color: #e5e7eb;
+}
+
+.resend-code-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.verification-help {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #f8fafc;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+}
+
+.help-title {
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.help-list {
+  list-style: none;
+  padding: 0;
+}
+
+.help-list li {
+  font-size: 0.875rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.help-list li::before {
+  content: "•";
+  color: #7c3aed;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.phone-verification-info {
+  background-color: #f8fafc;
+  border-radius: 0.5rem;
+  padding: 2rem;
+  border: 1px solid #e2e8f0;
+}
+
+.info-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 1.5rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.info-card {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+}
+
+.info-card-title {
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.info-list {
+  list-style: none;
+  padding: 0;
+}
+
+.info-list li {
+  font-size: 0.875rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.info-list li::before {
+  content: "•";
+  color: #7c3aed;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .phone-verification {
+    padding: 1rem;
+  }
+  
+  .status-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .phone-form-actions,
+  .verification-form-actions {
+    flex-direction: column;
+  }
+  
+  .verification-input {
+    width: 100%;
+    max-width: 250px;
+  }
+  
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .verification-metadata,
+  .last-attempt {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}
+
+/* Animation for loading states */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.send-code-btn:disabled,
+.verify-code-btn:disabled {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Focus states for accessibility */
+.edit-phone-btn:focus,
+.verify-phone-btn:focus,
+.send-code-btn:focus,
+.cancel-edit-btn:focus,
+.verify-code-btn:focus,
+.resend-code-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #7c3aed, 0 0 0 4px rgba(124, 58, 237, 0.1);
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .current-phone-status {
+    border: 2px solid #111827;
+  }
+  
+  .status-badge {
+    border: 1px solid currentColor;
+  }
+  
+  .verification-input {
+    border: 2px solid #111827;
+  }
+}
